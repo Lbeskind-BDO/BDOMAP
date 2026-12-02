@@ -1,1 +1,1 @@
-(function(){try{if(window.self!==window.top||/[?&]embed=1/.test(location.search))document.documentElement.classList.add('emb');}catch(e){document.documentElement.classList.add('emb');}})();
+(function(){try{var e=document.documentElement;if(window.self!==window.top||/[?&]embed=1/.test(location.search)){e.classList.add('emb');if(/[?&]panel=1/.test(location.search))e.classList.add('pn');}}catch(x){document.documentElement.classList.add('emb');}})();
