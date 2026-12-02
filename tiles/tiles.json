@@ -1,0 +1,19 @@
+{
+ "tileSize": 256,
+ "minZoom": 1,
+ "maxZoom": 7,
+ "ext": "jpg",
+ "z7_range": [
+  -67,
+  55,
+  -71,
+  37
+ ],
+ "tile_world_units_z7": 25600,
+ "seaColor": [
+  29,
+  54,
+  55
+ ],
+ "world_to_z7_pixel": "px=(X/25600 - -67)*256 ; py=(-Z/25600 - -71)*256 (X east, Z north; y tile index grows southward)"
+}
