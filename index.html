@@ -5,13 +5,14 @@
 <meta name="robots" content="noindex,nofollow,noarchive,noimageindex,noai,noimageai">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="embed.js"></script><link rel="stylesheet" href="lib/leaflet.css"><link rel="stylesheet" href="app.css"></head><body>
+<link rel="stylesheet" href="lib/leaflet.css"><link rel="stylesheet" href="app.css"></head><body>
 <div id="map"></div>
 <div id="panel"><header><span>BDO 지도</span><button id="pm" title="접기">–</button></header>
 <div id="body">
-<input id="q" placeholder="노드 · NPC 검색" autocomplete="off"><div id="res"></div>
+<input id="q" placeholder="노드 · NPC · 아이템 · 집(용도) 검색" autocomplete="off"><div id="res"></div>
+
 <div class="sec">시점 저장<span class="hint">Alt+숫자 저장 · 숫자키 이동</span></div><div class="slots" id="slots"></div>
-<div class="sec">연결 설계</div><div class="btns"><button class="btn" id="bMine">내 노드 만들기</button><button class="btn" id="bGoal">목표 지정</button><button class="btn" id="bOpt">최소 공헌도 연결 계산</button><button class="btn" id="bApply" hidden>결과 적용</button><button class="btn" id="bClr">초기화</button></div><div id="ds"></div>
+<div class="sec">내 노드</div><div class="btns"><button class="btn" id="bMine" hidden>내 노드 만들기</button><button class="btn" id="bGoal" hidden>목표 지정</button><button class="btn" id="bOpt" hidden>최소 공헌도 연결 계산</button><button class="btn" id="bApply" hidden>결과 적용</button><button class="btn" id="bClr">초기화</button></div><div id="ds"></div>
 <div class="sec">레이어</div>
 <div class="row"><span>구름</span><div class="sw on" data-l="cloud"></div></div>
 <div class="row"><span>노드 연결선</span><div class="sw on" data-l="links"></div></div>
@@ -23,4 +24,4 @@
 <div class="sec">노드 종류</div><div class="chips" id="chips"></div>
 </div></div>
 <div id="toast"></div>
-<script src="lib/leaflet.js"></script><script src="app.js"></script></body></html>
+<script src="lib/leaflet.js"></script><script src="app.js?v=202612051148"></script></body></html>
